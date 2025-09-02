@@ -1,0 +1,2 @@
+mkdir contagem-patio
+cd contagem-patio

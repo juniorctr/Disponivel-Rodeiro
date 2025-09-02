@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Rodeiros Disponíveis</title>
+    <!-- jsPDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <!-- AutoTable -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.4/jspdf.plugin.autotable.min.js"></script>
+    
+    <!-- Importar CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Rodeiros disponíveis no pátio</h1>
+
+    <div class="bloco">
+        <label for="dataInicial"><b>Data Inicial:</b></label>
+        <input type="date" id="dataInicial">
+    </div>
+
+    <div class="bloco">
+        <label for="nome"><b>Nome:</b></label>
+        <input type="text" id="nome" placeholder="Digite seu nome">
+    </div>
+
+    <div class="bloco">
+        <b>Selecione o pátio:</b><br>
+        <button class="botao" onclick="selecionarPatio('Sul')">Pátio Sul</button>
+        <button class="botao" onclick="selecionarPatio('Norte')">Pátio Norte</button>
+    </div>
+
+    <div class="bloco">
+        <b>Selecione a classe:</b><br>
+        <button class="botao" onclick="selecionarClasse('GDT')">GDT</button>
+        <button class="botao" onclick="selecionarClasse('GDU')">GDU</button>
+    </div>
+
+    <div id="listaClasses"></div>
+
+    <div id="resultado">
+        Preencha as opções acima.
+    </div>
+
+    <div class="bloco">
+        <button class="botao" onclick="exportarPDF()">Exportar PDF</button>
+    </div>
+
+    <!-- Script JS -->
+    <script src="script.js"></script>
+</body>
+</html>
